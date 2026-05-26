@@ -18,7 +18,7 @@ export default function Home() {
       <section className="border-b border-stone-200 pb-8">
         <p className="text-sm font-bold uppercase text-amber-800">Lightweight game wiki</p>
         <h1 className="mt-3 max-w-3xl text-4xl font-bold text-stone-950 sm:text-5xl">
-          Against the Storm guide database
+          Against the Storm Guide Database
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-stone-700">
           A compact reference for blueprint picks, production outputs, and species fit. Start with three practical
