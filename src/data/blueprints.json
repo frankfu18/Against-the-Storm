@@ -1,0 +1,301 @@
+[
+  {
+    "slug": "lumber-mill",
+    "name": "Lumber Mill",
+    "tier": "S",
+    "producedResources": ["Planks (★★★)", "Scrolls (★)", "Pack of Trade Goods (★)"],
+    "species": ["Beavers"],
+    "description": "A cornerstone production building for wood-heavy settlements. The Lumber Mill turns raw wood into efficient Planks and helps stabilize construction, trade packs, and early resolve plans.",
+    "tips": [
+      "Prioritize it when Planks are slowing housing, camps, or service buildings.",
+      "Pairs well with wood-rich maps and Beaver-heavy settlements."
+    ],
+    "relatedBlueprints": ["brickyard", "smokehouse"]
+  },
+  {
+    "slug": "smokehouse",
+    "name": "Smokehouse",
+    "tier": "A",
+    "producedResources": ["Jerky (★★★)", "Pottery (★)", "Incense (★)"],
+    "species": ["Lizards"],
+    "description": "A strong food-processing blueprint that shines when meat or insects are available. The Smokehouse supports complex food production while offering useful secondary recipes for service goods.",
+    "tips": [
+      "Pick it when you have steady meat or insects and need resolve from complex food.",
+      "Its Pottery and Incense recipes can cover service-chain gaps in a pinch."
+    ],
+    "relatedBlueprints": ["lumber-mill", "brickyard"]
+  },
+  {
+    "slug": "brickyard",
+    "name": "Brickyard",
+    "tier": "A",
+    "producedResources": ["Bricks (★★★)", "Pottery (★★)", "Crystalized Dew (★)"],
+    "species": ["Frogs"],
+    "description": "A reliable building-materials pick for settlements that need durable construction paths. The Brickyard makes efficient Bricks and provides flexible support for containers and late-game metal needs.",
+    "tips": [
+      "Take it when clay, stone, or reeds make Bricks easy to sustain.",
+      "The Pottery recipe is useful when food or service chains need containers."
+    ],
+    "relatedBlueprints": ["lumber-mill", "smokehouse"]
+  },
+  {
+    "slug": "carpenter",
+    "name": "Carpenter",
+    "tier": "S",
+    "producedResources": ["Planks (★★)", "Tools (★)", "Pack of Luxury Goods (★)"],
+    "species": ["Beavers"],
+    "description": "A flexible industry blueprint that improves Plank production while adding access to Tools and luxury packs for cache openings, orders, and late-game trade value.",
+    "tips": [
+      "Draft it early when Planks are a bottleneck but you still want a path into Tools.",
+      "The luxury pack recipe becomes stronger when trade routes or merchant orders reward packs."
+    ],
+    "relatedBlueprints": ["lumber-mill", "toolshop", "workshop"]
+  },
+  {
+    "slug": "bakery",
+    "name": "Bakery",
+    "tier": "A",
+    "producedResources": ["Biscuits (★★)", "Pie (★★)", "Pottery (★★)"],
+    "species": ["Humans", "Beavers"],
+    "description": "A dependable complex-food building that turns flour chains into resolve gains and gives settlements a useful secondary container recipe.",
+    "tips": [
+      "Pick it when grain, roots, or herbs can support steady Flour production.",
+      "It is strongest when at least two species benefit from Biscuits or Pie."
+    ],
+    "relatedBlueprints": ["rain-mill", "cookhouse", "brickyard"]
+  },
+  {
+    "slug": "brewery",
+    "name": "Brewery",
+    "tier": "B",
+    "producedResources": ["Ale (★★★)", "Pickled Goods (★)", "Pottery (★★)"],
+    "species": ["Humans", "Beavers"],
+    "description": "A service-focused blueprint centered on Ale production, with backup food and container utility when the settlement has the right crops and vessels.",
+    "tips": [
+      "Use it when a Tavern, Clan Hall, or Ale order gives the recipe immediate value.",
+      "Avoid forcing it without container production or reliable crop inputs."
+    ],
+    "relatedBlueprints": ["granary", "cooperage", "bakery"]
+  },
+  {
+    "slug": "cookhouse",
+    "name": "Cookhouse",
+    "tier": "A",
+    "producedResources": ["Skewers (★★)", "Biscuits (★)", "Pigment (★)"],
+    "species": ["Lizards", "Foxes"],
+    "description": "A practical food blueprint for settlements with meat, insects, vegetables, or flour inputs. It covers Skewers while offering a modest fallback into Biscuits.",
+    "tips": [
+      "Take it when Lizards or Foxes need complex food and your map has meat or insects.",
+      "The Pigment recipe is a bonus, not the main reason to draft it."
+    ],
+    "relatedBlueprints": ["smokehouse", "bakery", "ranch"]
+  },
+  {
+    "slug": "kiln",
+    "name": "Kiln",
+    "tier": "A",
+    "producedResources": ["Coal (★★★)", "Bricks (★)", "Jerky (★)"],
+    "species": ["Lizards", "Beavers"],
+    "description": "A fuel-stabilizing industry blueprint that can solve Coal needs while adding emergency Bricks and Jerky support.",
+    "tips": [
+      "Draft it when fuel pressure is high or woodcutting hostility needs to be reduced.",
+      "The Coal recipe can support hearth fuel, production chains, and event requirements."
+    ],
+    "relatedBlueprints": ["brickyard", "smokehouse", "furnace"]
+  },
+  {
+    "slug": "clothier",
+    "name": "Clothier",
+    "tier": "B",
+    "producedResources": ["Coats (★★★)", "Scrolls (★)", "Waterskins (★)"],
+    "species": ["Beavers", "Harpies"],
+    "description": "A comfort-goods blueprint that turns Fabric chains into Coats and adds small support for education or container routes.",
+    "tips": [
+      "Pick it when cold-weather resolve or Coat orders matter.",
+      "Make sure Fabric production is stable before relying on it for resolve."
+    ],
+    "relatedBlueprints": ["weaver", "lumber-mill", "ranch"]
+  },
+  {
+    "slug": "weaver",
+    "name": "Weaver",
+    "tier": "A",
+    "producedResources": ["Fabric (★★★)", "Training Gear (★)", "Pack of Luxury Goods (★)"],
+    "species": ["Harpies", "Beavers"],
+    "description": "A strong Fabric blueprint that supports clothing, service goods, and luxury packs from plant fiber, reeds, or leather chains.",
+    "tips": [
+      "Use it when Fabric is limiting housing, coats, or advanced production buildings.",
+      "Training Gear and luxury packs are useful secondary outlets once Fabric needs are covered."
+    ],
+    "relatedBlueprints": ["clothier", "ranch", "carpenter"]
+  },
+  {
+    "slug": "provisioner",
+    "name": "Provisioner",
+    "tier": "A",
+    "producedResources": ["Flour (★★)", "Barrels (★★)", "Pack of Provisions (★★)"],
+    "species": ["Humans", "Beavers"],
+    "description": "A trade and food-chain support blueprint that converts crop surpluses into Flour, Barrels, and provision packs.",
+    "tips": [
+      "Draft it when trade routes are central to your economy.",
+      "It pairs well with farms, bakeries, and pickled-goods chains."
+    ],
+    "relatedBlueprints": ["bakery", "cooperage", "granary"]
+  },
+  {
+    "slug": "cooperage",
+    "name": "Cooperage",
+    "tier": "B",
+    "producedResources": ["Barrels (★★★)", "Training Gear (★)", "Wine (★)"],
+    "species": ["Beavers", "Humans"],
+    "description": "A container-focused blueprint for settlements that need Barrels to unlock pickled goods, ale, wine, or trade chains.",
+    "tips": [
+      "Pick it when container access is the missing piece for multiple recipes.",
+      "Its value rises when Wine or Training Gear also supports resolve services."
+    ],
+    "relatedBlueprints": ["brewery", "provisioner", "granary"]
+  },
+  {
+    "slug": "workshop",
+    "name": "Workshop",
+    "tier": "A",
+    "producedResources": ["Planks (★★)", "Fabric (★★)", "Bricks (★★)"],
+    "species": ["Beavers"],
+    "description": "A universal building-materials blueprint that keeps construction moving when specialized Plank, Fabric, or Brick options have not appeared.",
+    "tips": [
+      "Best as an early safety pick when several construction materials are strained.",
+      "Replace or supplement it later if a stronger specialized blueprint appears."
+    ],
+    "relatedBlueprints": ["lumber-mill", "brickyard", "weaver"]
+  },
+  {
+    "slug": "furnace",
+    "name": "Furnace",
+    "tier": "B",
+    "producedResources": ["Copper Bars (★★★)", "Bricks (★)", "Pie (★)"],
+    "species": ["Beavers", "Frogs"],
+    "description": "A metal-chain blueprint that turns ore or dew access into Copper Bars while providing minor support for Bricks and Pie.",
+    "tips": [
+      "Draft it when Tools, pipes, or metal-based orders are likely to matter.",
+      "It needs reliable ore, dew, or trader support to justify the worker time."
+    ],
+    "relatedBlueprints": ["smithy", "toolshop", "kiln"]
+  },
+  {
+    "slug": "smithy",
+    "name": "Smithy",
+    "tier": "A",
+    "producedResources": ["Tools (★★)", "Copper Bars (★)", "Pack of Trade Goods (★★)"],
+    "species": ["Beavers", "Frogs"],
+    "description": "A strong late-objective blueprint that turns metal chains into Tools and trade packs for caches, orders, and merchant value.",
+    "tips": [
+      "Pick it when you already have ore, dew, or Copper Bar production online.",
+      "Tools can convert dangerous glade caches into reputation and resources."
+    ],
+    "relatedBlueprints": ["furnace", "toolshop", "carpenter"]
+  },
+  {
+    "slug": "tinctury",
+    "name": "Tinctury",
+    "tier": "B",
+    "producedResources": ["Wine (★★)", "Tea (★)", "Pack of Luxury Goods (★★)"],
+    "species": ["Foxes", "Humans"],
+    "description": "A luxury-goods blueprint for settlements leaning into service buildings, trade packs, or resolve pushes from drink and leisure chains.",
+    "tips": [
+      "Draft it when Wine, Tea, or luxury packs can satisfy active orders.",
+      "It works best after container and crop inputs are already secure."
+    ],
+    "relatedBlueprints": ["apothecary", "cooperage", "brewery"]
+  },
+  {
+    "slug": "apothecary",
+    "name": "Apothecary",
+    "tier": "B",
+    "producedResources": ["Tea (★★)", "Incense (★★)", "Biscuits (★)"],
+    "species": ["Foxes", "Humans"],
+    "description": "A service-and-food support blueprint that can turn herb routes into Tea, Incense, and a backup Biscuit recipe.",
+    "tips": [
+      "Use it when your settlement has service buildings that consume Tea or Incense.",
+      "The Biscuit recipe is useful if Flour exists but better food buildings are missing."
+    ],
+    "relatedBlueprints": ["tinctury", "druids-hut", "bakery"]
+  },
+  {
+    "slug": "druids-hut",
+    "name": "Druid's Hut",
+    "tier": "B",
+    "producedResources": ["Oil (★★)", "Incense (★★)", "Pigment (★)"],
+    "species": ["Foxes", "Harpies"],
+    "description": "A service support blueprint that converts plant and herb inputs into Oil, Incense, and Pigment for events, services, and production bonuses.",
+    "tips": [
+      "Pick it when Oil can support events, fuel pressure, or production-chain needs.",
+      "Incense makes it stronger when religion or service resolve is part of the plan."
+    ],
+    "relatedBlueprints": ["apothecary", "press", "tinctury"]
+  },
+  {
+    "slug": "granary",
+    "name": "Granary",
+    "tier": "A",
+    "producedResources": ["Pickled Goods (★★)", "Pack of Crops (★★)", "Fabric (★)"],
+    "species": ["Humans", "Foxes"],
+    "description": "A crop-conversion blueprint that supports pickled goods and trade packs while giving a light Fabric fallback.",
+    "tips": [
+      "Draft it when farms or gathering camps create a steady crop surplus.",
+      "Pickled Goods are much easier to sustain when containers are already solved."
+    ],
+    "relatedBlueprints": ["cooperage", "provisioner", "brewery"]
+  },
+  {
+    "slug": "ranch",
+    "name": "Ranch",
+    "tier": "A",
+    "producedResources": ["Meat (★★★)", "Leather (★★)", "Eggs (★★)"],
+    "species": ["Lizards", "Harpies"],
+    "description": "A conversion blueprint that turns plant-based surpluses into animal products for Skewers, Jerky, clothing, and other food chains.",
+    "tips": [
+      "Use it when grain, vegetables, or plant fiber are abundant but protein is scarce.",
+      "It becomes excellent when multiple complex-food recipes need meat or eggs."
+    ],
+    "relatedBlueprints": ["cookhouse", "smokehouse", "clothier"]
+  },
+  {
+    "slug": "press",
+    "name": "Press",
+    "tier": "A",
+    "producedResources": ["Oil (★★★)", "Flour (★)", "Pack of Trade Goods (★)"],
+    "species": ["Humans", "Foxes"],
+    "description": "A high-value Oil blueprint that also gives minor Flour and trade-pack support for settlements with steady crops or plant inputs.",
+    "tips": [
+      "Pick it when Oil can solve events, fuel pressure, or production-chain needs.",
+      "The Flour recipe can bridge into Biscuits or Pie if no better mill appears."
+    ],
+    "relatedBlueprints": ["druids-hut", "rain-mill", "provisioner"]
+  },
+  {
+    "slug": "rain-mill",
+    "name": "Rain Mill",
+    "tier": "A",
+    "producedResources": ["Flour (★★★)", "Scrolls (★)", "Pack of Trade Goods (★)"],
+    "species": ["Humans", "Beavers"],
+    "description": "A premium Flour blueprint that powers Biscuits and Pie while adding modest education and trade-pack utility.",
+    "tips": [
+      "Draft it when complex food is blocked by weak Flour production.",
+      "It pairs naturally with Bakery, Cookhouse, and other flour-consuming buildings."
+    ],
+    "relatedBlueprints": ["bakery", "cookhouse", "press"]
+  },
+  {
+    "slug": "toolshop",
+    "name": "Toolshop",
+    "tier": "A",
+    "producedResources": ["Tools (★★★)", "Barrels (★)", "Waterskins (★)"],
+    "species": ["Beavers", "Frogs"],
+    "description": "A specialized Tools blueprint for settlements that can support metal production and want to convert caches into reputation.",
+    "tips": [
+      "Draft it after Copper Bars or Crystalized Dew are realistic to sustain.",
+      "It is strongest on maps where dangerous glade caches can close the run."
+    ],
+    "relatedBlueprints": ["smithy", "furnace", "carpenter"]
+  }
+]

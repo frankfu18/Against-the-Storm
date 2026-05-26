@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://against-the-storm-guide.example.com/schemas/blueprints.schema.json",
+  "title": "Against the Storm Blueprints",
+  "description": "Reusable schema for local Against the Storm blueprint guide data.",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/blueprint"
+  },
+  "minItems": 1,
+  "$defs": {
+    "blueprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "name",
+        "tier",
+        "description",
+        "producedResources",
+        "species",
+        "tips",
+        "relatedBlueprints"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "URL-safe identifier used in /blueprints/[slug]."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tier": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Guide tier or rating label."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "producedResources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "species": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tips": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "relatedBlueprints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}
